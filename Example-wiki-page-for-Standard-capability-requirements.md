@@ -20,8 +20,6 @@ Given at least one result is returned
 When the results are displayed  
 Then the system will provide a way to navigate through results (e.g. scrolling)  
 
-NEW AC*
-
 Given no results are returned  
 When the user views the page  
 Then the system will display a message "No results match that search criteria. Please change the criteria and try again.
