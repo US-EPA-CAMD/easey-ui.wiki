@@ -1,8 +1,8 @@
-# Example wiki page 
+# Standard capability requirements
 
 ### Search
 
-Given a user has accessed the facility data
+`Given a user has accessed the facility data
 When the data is displayed
 Then the user has the ability to search
 
@@ -22,4 +22,4 @@ NEW AC*
 
 Given no results are returned
 When the user views the page
-Then the system will display a message "No results match that search criteria. Please change the criteria and try again."
+Then the system will display a message "No results match that search criteria. Please change the criteria and try again.`
